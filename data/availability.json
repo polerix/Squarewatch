@@ -2,8 +2,8 @@
   "country": "CA",
   "movies": {
     "psycho": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:10:09.658237Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:41:51.68277Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/psycho-1960",
       "offers": [
@@ -35,8 +35,8 @@
       ]
     },
     "troll": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T15:35:48.568004Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T06:16:57.417211Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/troll-2",
       "offers": [
@@ -63,8 +63,8 @@
       ]
     },
     "things": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:31:06.849408Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:38:01.475946Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/things",
       "offers": [
@@ -111,8 +111,8 @@
       ]
     },
     "thing": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T22:25:41.94208Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:44:01.829318Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-thing-1982",
       "offers": [
@@ -169,8 +169,8 @@
       ]
     },
     "trick": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T06:58:34.047549Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T14:17:58.98797Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/trick-r-treat",
       "offers": [
@@ -192,8 +192,8 @@
       ]
     },
     "halloween": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:16:03.664374Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:43:07.365419Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/halloween-1978",
       "offers": [
@@ -235,8 +235,8 @@
       ]
     },
     "elf": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:25:48.0034Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-21T18:05:31.984177Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/elf",
       "offers": [
@@ -273,8 +273,8 @@
       ]
     },
     "homealone": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:34:40.189584Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-22T22:25:41.977592Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/home-alone",
       "offers": [
@@ -301,20 +301,15 @@
       ]
     },
     "blackchristmas": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:05:52.80439Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:40:57.081726Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/black-christmas",
       "offers": [
         {
-          "provider": "AMC+ Amazon Channel",
-          "type": "Subscription",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7eb8aab6-f401-6e4d-996c-6090344d529c"
-        },
-        {
           "provider": "Fandor",
           "type": "Subscription",
-          "url": "https://www.fandor.com/details-movie/60f1bea34977f80c8a9b98fc/black-christmas"
+          "url": "https://www.fandor.com/details/60f1bea34977f80c8a9b98fc/black-christmas"
         },
         {
           "provider": "Midnight Pulp",
@@ -354,8 +349,8 @@
       ]
     },
     "wonderful": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:23:45.318857Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:41:43.200798Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/its-a-wonderful-life",
       "offers": [
@@ -412,8 +407,8 @@
       ]
     },
     "muppets": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:26:02.5702Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:42:38.368087Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-muppet-christmas-carol",
       "offers": [
@@ -440,8 +435,8 @@
       ]
     },
     "harry": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:25:14.617511Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:23:12.226019Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/when-harry-met-sally",
       "offers": [
@@ -468,8 +463,8 @@
       ]
     },
     "apartment": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:23:24.812981Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:42:11.727343Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-apartment",
       "offers": [
@@ -506,8 +501,8 @@
       ]
     },
     "trading": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:17:02.752137Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:03:56.740703Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/trading-places",
       "offers": [
@@ -549,8 +544,8 @@
       ]
     },
     "nye": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:21:10.036895Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:48:01.648237Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/new-years-eve",
       "offers": [
@@ -587,8 +582,8 @@
       ]
     },
     "paddington": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:07:55.798487Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:42:27.701069Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/paddington-2",
       "offers": [
@@ -625,8 +620,8 @@
       ]
     },
     "fox": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:34:47.30119Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:33:33.355877Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/fantastic-mr-fox",
       "offers": [
@@ -668,8 +663,8 @@
       ]
     },
     "mitchells": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:18:28.266398Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:42:47.712417Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/connected-2020",
       "offers": [
@@ -696,7 +691,7 @@
         {
           "provider": "CosmoGo",
           "type": "Stream",
-          "url": "https://www.cosmogo.com/#!/hero/cp814380"
+          "url": "https://www.cosmogo.com/#!/hero/cp814381"
         }
       ]
     },
@@ -736,11 +731,13 @@
           "type": "Stream",
           "url": "https://www.flixfling.com/justwatch/24707"
         }
-      ]
+      ],
+      "attemptedAt": "2026-11-26T19:35:58.130589Z",
+      "error": "HTTP Error 504: Gateway Timeout"
     },
     "rabbit": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T23:02:46.403706Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-19T23:13:16.537666Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/peter-rabbit",
       "offers": [
@@ -782,8 +779,8 @@
       ]
     },
     "benhur": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:11:38.058798Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:47:23.56595Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/ben-hur",
       "offers": [
@@ -810,8 +807,8 @@
       ]
     },
     "egypt": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:20:29.619465Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:41:59.896661Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-prince-of-egypt",
       "offers": [
@@ -843,8 +840,8 @@
       ]
     },
     "easterparade": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T02:53:21.460186Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:33:02.993943Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/easter-parade",
       "offers": [
@@ -861,8 +858,8 @@
       ]
     },
     "victoria": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T11:07:50.910271Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:41:59.21277Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-young-victoria",
       "offers": [
@@ -904,8 +901,8 @@
       ]
     },
     "kingsspeech": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:32:15.490336Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:41:54.360502Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-kings-speech",
       "offers": [
@@ -938,12 +935,17 @@
           "provider": "CosmoGo",
           "type": "Stream",
           "url": "https://www.cosmogo.com/#!/hero/cp124212"
+        },
+        {
+          "provider": "Plex Live TV",
+          "type": "Stream",
+          "url": "https://watch.plex.tv/live-tv/channel/moviesphere-6?autoplay=1&utm_content=6663510e7ce166787145c6a9&utm_medium=deeplink&utm_source=justWatch-linear-catalog"
         }
       ]
     },
     "queen": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:06:31.957244Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:41:48.688949Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-queen",
       "offers": [
@@ -961,17 +963,12 @@
           "provider": "Plex Live TV",
           "type": "Stream",
           "url": "https://watch.plex.tv/live-tv/channel/moviesphere-6?autoplay=1&utm_content=6663510e7ce166787145c6a9&utm_medium=deeplink&utm_source=justWatch-linear-catalog"
-        },
-        {
-          "provider": "Tubi TV Live",
-          "type": "Stream",
-          "url": "https://tubitv.com/live/400000053/"
         }
       ]
     },
     "boncop": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-07T09:28:20.518001Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:30:33.26627Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/bon-cop-bad-cop",
       "offers": [
@@ -1013,8 +1010,8 @@
       ]
     },
     "oneweek": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T02:38:38.178341Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T14:53:54.954653Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/one-week-2008",
       "offers": [
@@ -1056,8 +1053,8 @@
       ]
     },
     "seduction": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:28:48.066643Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:42:01.859984Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-grand-seduction",
       "offers": [
@@ -1109,8 +1106,8 @@
       ]
     },
     "stillmine": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:23:18.481928Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T15:30:24.243607Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/still-mine",
       "offers": [
@@ -1127,8 +1124,8 @@
       ]
     },
     "bay": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T08:23:41.591858Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-24T17:04:56.371506Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-bay-of-love-and-sorrows",
       "offers": [
@@ -1140,8 +1137,8 @@
       ]
     },
     "indianhorse": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:27:54.513294Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T08:55:33.039086Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/indian-horse",
       "offers": [
@@ -1176,6 +1173,11 @@
           "url": "https://www.cosmogo.com/#!/hero/cp353002"
         },
         {
+          "provider": "Plex",
+          "type": "Stream",
+          "url": "https://watch.plex.tv/movie/indian-horse-2017?autoplay=1&utm_content=5d776d5c96b655001fe4708f&utm_medium=deeplink&utm_source=justWatch-v2-catalog"
+        },
+        {
           "provider": "Tubi TV",
           "type": "Stream",
           "url": "https://tubitv.com/movies/100018456"
@@ -1183,8 +1185,8 @@
       ]
     },
     "rhymes": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-07T09:17:57.694941Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:27:37.751067Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/rhymes-for-young-ghouls",
       "offers": [
@@ -1236,8 +1238,8 @@
       ]
     },
     "beans": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T03:02:44.178843Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T01:57:00.531428Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/beans",
       "offers": [
@@ -1279,8 +1281,8 @@
       ]
     },
     "angryinuk": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:18:34.559355Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:50:46.30961Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/angry-inuk",
       "offers": [
@@ -1322,8 +1324,8 @@
       ]
     },
     "ninefive": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:10:27.718865Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:30:33.685357Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/nine-to-five",
       "offers": [
@@ -1370,15 +1372,15 @@
       ]
     },
     "pride": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
       "sourceUpdatedAt": null,
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/pride",
       "offers": []
     },
     "sorry": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T16:44:34.253826Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T12:33:26.218112Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/sorry-to-bother-you",
       "offers": [
@@ -1400,15 +1402,15 @@
       ]
     },
     "road": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
       "sourceUpdatedAt": null,
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/goin-down-the-road",
       "offers": []
     },
     "planes": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T21:15:37.757027Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T18:04:14.743113Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/planes-trains-and-automobiles",
       "offers": [
@@ -1445,8 +1447,8 @@
       ]
     },
     "april": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T02:46:37.56629Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:35:51.857414Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/pieces-of-april",
       "offers": [
@@ -1483,8 +1485,8 @@
       ]
     },
     "holidays": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:13:07.4516Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-25T12:55:28.137492Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/home-for-the-holidays",
       "offers": [
@@ -1531,8 +1533,8 @@
       ]
     },
     "passchendaele": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T15:21:07.341664Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:46:48.250548Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/passchendaele",
       "offers": [
@@ -1579,8 +1581,8 @@
       ]
     },
     "hyena": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:07:19.184942Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T14:55:15.801837Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/hyena-road",
       "offers": [
@@ -1615,6 +1617,11 @@
           "url": "https://www.cosmogo.com/#!/hero/cp236557"
         },
         {
+          "provider": "Plex",
+          "type": "Stream",
+          "url": "https://watch.plex.tv/movie/hyena-road-2015?autoplay=1&utm_content=5d9f3c906fc551001ef89496&utm_medium=deeplink&utm_source=justWatch-v2-catalog"
+        },
+        {
           "provider": "Tubi TV",
           "type": "Stream",
           "url": "https://tubitv.com/movies/571028"
@@ -1622,8 +1629,8 @@
       ]
     },
     "1917": {
-      "checkedAt": "2026-10-06T13:23:10.004537Z",
-      "sourceUpdatedAt": "2026-10-03T09:30:46.942453Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T17:40:03.597281Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/1917",
       "offers": [
@@ -1649,41 +1656,29 @@
         },
         {
           "provider": "Amazon Video",
-          "type": "Rent",
+          "type": "Stream",
           "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4b77af3-b88f-1d33-46a2-671197806e21"
         },
         {
           "provider": "Apple TV Store",
-          "type": "Rent",
+          "type": "Stream",
           "url": "https://tv.apple.com/ca/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1490807532"
         },
         {
           "provider": "CosmoGo",
-          "type": "Rent",
+          "type": "Stream",
           "url": "https://www.cosmogo.com/#!/hero/cp375397"
         },
         {
-          "provider": "Amazon Video",
-          "type": "Buy",
-          "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d4b77af3-b88f-1d33-46a2-671197806e21"
-        },
-        {
-          "provider": "Apple TV Store",
-          "type": "Buy",
-          "url": "https://tv.apple.com/ca/movie/1917/umc.cmc.6obl95cblvxp3q916q1t66w66?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1490807532"
-        },
-        {
-          "provider": "CosmoGo",
-          "type": "Buy",
-          "url": "https://www.cosmogo.com/#!/hero/cp375397"
+          "provider": "FlixFling",
+          "type": "Stream",
+          "url": "https://www.flixfling.com/justwatch/27157"
         }
-      ],
-      "attemptedAt": "2026-11-09T01:31:16.644880Z",
-      "error": "Year mismatch: expected 2019, received 2020"
+      ]
     },
     "bestyears": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
-      "sourceUpdatedAt": "2026-11-08T20:13:43.487156Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
+      "sourceUpdatedAt": "2026-11-26T14:36:09.384262Z",
       "source": "justwatch",
       "url": "https://www.justwatch.com/ca/movie/the-best-years-of-our-lives",
       "offers": [
@@ -1710,7 +1705,7 @@
       ]
     },
     "acadia": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
       "sourceUpdatedAt": null,
       "source": "nfb",
       "url": "https://www.nfb.ca/film/acadia_acadia/",
@@ -1723,7 +1718,7 @@
       ]
     },
     "evangeline": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
       "sourceUpdatedAt": null,
       "source": "nfb",
       "url": "https://www.nfb.ca/film/evangelines_quest/",
@@ -1736,7 +1731,7 @@
       ]
     },
     "edith": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
       "sourceUpdatedAt": null,
       "source": "nfb",
       "url": "https://www.nfb.ca/film/edith_butler_daughter_of_the_wind/",
@@ -1749,7 +1744,7 @@
       ]
     },
     "bloodquantum": {
-      "checkedAt": "2026-11-09T01:31:16.644880Z",
+      "checkedAt": "2026-11-26T19:35:58.130589Z",
       "sourceUpdatedAt": null,
       "source": "cbc",
       "url": "https://gem.cbc.ca/blood-quantum",
@@ -1762,5 +1757,5 @@
       ]
     }
   },
-  "lastRunAt": "2026-11-09T01:31:16.644880Z"
+  "lastRunAt": "2026-11-26T19:35:58.130589Z"
 }
